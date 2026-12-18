@@ -1,0 +1,86 @@
+{
+  "$schema": "https://pi.dev/schemas/models.schema.json",
+  "providers": {
+    "rknpu2": {
+      "baseUrl": "http://127.0.0.1:8080/v1",
+      "api": "openai-completions",
+      "apiKey": "local",
+      "models": [
+        {
+          "id": "MiniCPM-V-4.7-35B-A3B-QQQ-W4A8-Mixed-CT-RK3588",
+          "name": "MiniCPM-V 4.7 35B-A3B RKNPU2",
+          "contextWindow": 8192,
+          "maxTokens": 2048,
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "compat": {
+            "supportsReasoningEffort": false,
+            "thinkingFormat": "qwen",
+            "supportsStore": false,
+            "supportsDeveloperRole": false,
+            "supportsStrictMode": false,
+            "maxTokensField": "max_tokens"
+          }
+        },
+        {
+          "id": "MiniCPM5-15B-A2.5B-W4A8-Mixed-QQQ-SQ-RK3588",
+          "name": "MiniCPM5-15B RKNPU2",
+          "contextWindow": 8192,
+          "maxTokens": 2048,
+          "input": [
+            "text"
+          ],
+          "reasoning": true,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "compat": {
+            "supportsReasoningEffort": false,
+            "thinkingFormat": "qwen",
+            "supportsStore": false,
+            "supportsDeveloperRole": false,
+            "supportsStrictMode": false,
+            "maxTokensField": "max_tokens"
+          }
+        },
+        {
+          "id": "Qwen3.5-4B-W4A8-Mixed-QQQ-Rot-RK3588",
+          "name": "Qwen3.5-4B RKNPU2",
+          "contextWindow": 32768,
+          "maxTokens": 2048,
+          "input": [
+            "text",
+            "image"
+          ],
+          "reasoning": true,
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "compat": {
+            "supportsReasoningEffort": false,
+            "thinkingFormat": "qwen",
+            "supportsStore": false,
+            "supportsDeveloperRole": false,
+            "supportsStrictMode": false,
+            "maxTokensField": "max_tokens"
+          }
+        }
+      ]
+    }
+  }
+}
